@@ -1,6 +1,0 @@
-{
-  "name": "AuPlayer",
-  "description": "Локальный аудиоплеер AuPlayer в стиле неоморфизм на базе Media3 ExoPlayer",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
