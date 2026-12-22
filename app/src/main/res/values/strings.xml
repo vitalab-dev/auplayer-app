@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">AuPlayer</string>
+    <string name="media_notification_channel_name">Воспроизведение музыки</string>
+    <string name="widget_description">Мини-плеер 4×1 с изменением размера</string>
+    <string name="widget_default_title">Выберите трек</string>
+    <string name="widget_default_artist">Нажмите, чтобы открыть плеер</string>
+</resources>
