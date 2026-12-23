@@ -12,16 +12,16 @@
 
 ### Светлая тема
 <p align="center">
-  <img src="screenshots/01-folders-light.jpg" width="220" alt="Папки — светлая тема" />
-  <img src="screenshots/02-player-light.jpg" width="220" alt="Плеер — светлая тема" />
-  <img src="screenshots/03-list-light.jpg" width="220" alt="Список — светлая тема" />
+  <img src="screenshots/01-folders-light.jpg" width="31%" alt="Папки — светлая тема" />
+  <img src="screenshots/02-player-light.jpg" width="31%" alt="Плеер — светлая тема" />
+  <img src="screenshots/03-list-light.jpg" width="31%" alt="Список — светлая тема" />
 </p>
 
 ### Тёмная тема
 <p align="center">
-  <img src="screenshots/04-folders-dark.jpg" width="220" alt="Папки — тёмная тема" />
-  <img src="screenshots/05-player-dark.jpg" width="220" alt="Плеер — тёмная тема" />
-  <img src="screenshots/06-list-dark.jpg" width="220" alt="Список — тёмная тема" />
+  <img src="screenshots/04-folders-dark.jpg" width="31%" alt="Папки — тёмная тема" />
+  <img src="screenshots/05-player-dark.jpg" width="31%" alt="Плеер — тёмная тема" />
+  <img src="screenshots/06-list-dark.jpg" width="31%" alt="Список — тёмная тема" />
 </p>
 
 ## Установка и обновления
