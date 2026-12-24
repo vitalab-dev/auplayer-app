@@ -1,4 +1,6 @@
 # AuPlayer
+[English ↓](#english)
+
 
 Офлайн-плеер аудиокниг и аудиофайлов для Android на **Kotlin**, **Jetpack Compose** и **Material 3**.
 
@@ -34,3 +36,17 @@
 - **Политика конфиденциальности:** https://vitalab-dev.github.io/auplayer-privacy/
 - **Разработчик:** `vitalab-dev` (`vitalab.dev@gmail.com`)
 - **Лицензия:** MIT
+
+## English
+
+**AuPlayer** is a lightweight, 100% offline Android audiobook and audio player built with **Kotlin**, **Jetpack Compose**, and **Material 3**.
+
+- **100% offline** — no `INTERNET` permission in the manifest
+- **No ads, trackers, or analytics**
+- **MediaStore + SAF** — nested folders support for `.m4a`, `.m4b`, `.mp3`, `.flac`, `.opus`, and more
+- **Playlists & backups** (`.m3u` / `.json`)
+- **Background playback** with notification controls
+- **Light & dark themes** · **MIT License** · **~3.9 MB APK** (Android 7.0+)
+
+Download the latest signed APK + `SHA256SUMS` from [Releases](https://github.com/vitalab-dev/auplayer-app/releases) (or track updates in **Obtainium**).  
+Privacy Policy: https://vitalab-dev.github.io/auplayer-privacy/
